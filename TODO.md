@@ -20,7 +20,6 @@
 
 # 11.9.26
 
-1. need to add displayName to Mongoose schema
 2. run script to add in the PATCH on all movements
 
 const getMovements = await getAllMovements();
