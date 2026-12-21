@@ -18,13 +18,9 @@ Authorization: Bearer YOUR_TOKEN_HERE
 GET {{baseUrl}}/put mongodb movement id here
 
 ### update movement by id
-PATCH {{baseUrl}}/6acef3fe7b6cfaffc09b7de1
+PATCH {{baseUrl}}/put mongodb movement id here
 Content-Type: application/json 
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhZG1pbklkIjoiNmE5NGIwMTAyNGVjMmU4MThmZGViZmRjIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzk0ODc2MDM1LCJleHAiOjE3OTQ4Nzk2MzV9.inrmcSmTg9dg9x0WsMc81THjNQUQG5V_a1cG_m_hbO0
-
-{
-  "displayName": "Rock Over"
-}
+Authorization: Bearer YOUR_TOKEN_HERE
 
 ### (hard) delete movement by id
 DELETE {{baseUrl}}/put mongodb movement id here
