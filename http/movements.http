@@ -11,7 +11,7 @@ Authorization: Bearer YOUR_TOKEN_HERE
 GET {{baseUrl}}
 
 ### get all movements (admin)
-GET {{baseUrl}}/admin/all
+GET {{baseUrl}}/admin/all 
 Authorization: Bearer YOUR_TOKEN_HERE
 
 ### get movement by id

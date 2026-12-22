@@ -177,7 +177,7 @@ const movementQuerySchema = z.object({
   limit: z.coerce.number().int().min(1).max(100).default(10),
   order: z.enum(["ASC", "DESC"]).default("DESC"),
   orderBy: z
-    .enum(["movementName", "createdAt", "movementStatus"])
+    .enum(["movementName", "createdAt", "movementStatus", "isFeatured"])
     .default("createdAt"),
   movementStatus: z.enum(["draft", "needs-review", "published"]).optional(),
   movementExecution: z.enum(["static", "dynamic"]).optional(),
@@ -199,9 +199,7 @@ async function getAllMovements(req: Request, res: Response) {
   }
 
   const { page, limit, order, orderBy } = validation.data;
-
   const q = _.pick(validation.data, ["movementStatus", "movementExecution"]);
-
   const totalCount = await Movement.countDocuments(q);
   const totalPages = Math.ceil(totalCount / Number(limit));
 
