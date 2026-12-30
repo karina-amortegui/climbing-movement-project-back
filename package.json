@@ -1,6 +1,9 @@
 {
   "name": "climbing-movement-project",
   "version": "1.0.0",
+  "engines": {
+    "node": "24.x"
+  },
   "description": "CRUD system to save climbing movements then match movement to exercises. It will have a form for POSTing to Server to save into DB and then relate exercises to movement. Can also manage data in DB with CRUD operations.",
   "main": "index.js",
   "scripts": {
@@ -38,8 +41,13 @@
     "@types/express": "^5.0.6",
     "@types/jsonwebtoken": "^9.0.10",
     "@types/lodash": "^4.17.27",
-    "@types/node": "^22.20.2",
+    "@types/node": "^24.19.5",
     "tsx": "^4.23.13",
     "typescript": "^7.0.2"
+  },
+  "allowScripts": {
+    "bcrypt@6.0.0": true,
+    "esbuild@0.28.2": true,
+    "fsevents@2.3.3": true
   }
 }
