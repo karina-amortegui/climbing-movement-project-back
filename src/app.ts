@@ -1,5 +1,8 @@
 import { Request, Response } from "express";
 
+// Temporary CI failure test - remove before merging.
+const ciTest: number = "intentional error";
+
 // Load the express library
 const express = require("express");
 const cors = require("cors");
