@@ -5,7 +5,6 @@ const express = require("express");
 const cors = require("cors");
 const bcrypt = require("bcrypt");
 const jwt = require("jsonwebtoken");
-const path = require("path");
 
 const Admin = require("./models/admin.model");
 const movementRouter = require("./routes/movement.routes");
@@ -37,7 +36,6 @@ app.use(
     methods: ["GET", "POST", "PUT", "PATCH", "DELETE"],
   }),
 );
-app.use("/static", express.static(path.join(__dirname, "public")));
 
 // routes
 app.use("/movements", movementRouter);
